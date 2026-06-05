@@ -4,8 +4,12 @@ const links = {
   Services: [
     { label: "How It Works", href: "/how-it-works" },
     { label: "What's Tested", href: "/assessment" },
+    { label: "Imaging & Scans", href: "/screening" },
+    { label: "CAC Heart Scan", href: "/screening#cac" },
+    { label: "Cleerly CCTA", href: "/screening#ccta" },
+    { label: "CIMT Ultrasound", href: "/screening#cimt" },
+    { label: "Whole Body MRI + Liquid Biopsy", href: "/screening#mri-biopsy" },
     { label: "Pricing", href: "/pricing" },
-    { label: "Sample Report", href: "/assessment#sample-report" },
   ],
   Company: [
     { label: "About Us", href: "/about" },

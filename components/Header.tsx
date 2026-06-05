@@ -5,6 +5,7 @@ import { useState } from "react";
 const nav = [
   { label: "How It Works", href: "/how-it-works" },
   { label: "What's Tested", href: "/assessment" },
+  { label: "Imaging & Scans", href: "/screening" },
   { label: "Pricing", href: "/pricing" },
   { label: "About", href: "/about" },
 ];

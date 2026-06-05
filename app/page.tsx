@@ -285,6 +285,43 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Imaging & Scans Teaser */}
+      <section className="py-24 px-6">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <p className="text-xs font-semibold text-[var(--color-teal)] uppercase tracking-widest mb-3">Advanced Imaging</p>
+            <h2 className="text-4xl text-white">Blood tells you the risk.<br />Imaging shows you the damage.</h2>
+            <p className="text-[var(--color-muted)] mt-4 max-w-xl mx-auto text-sm leading-relaxed">
+              ClarityCardio coordinates four category-leading screening tests with referrals to credentialed centers near you. No physician order needed.
+            </p>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
+            {[
+              { icon: "🫀", name: "CAC Heart Scan", desc: "Detect calcified coronary plaque. The fastest cardiac risk reclassifier available.", price: "From $75", href: "/screening#cac" },
+              { icon: "🔬", name: "Cleerly CCTA", desc: "AI-analyzed CT angiography. Sees dangerous soft plaque a CAC scan misses.", price: "From $400", href: "/screening#ccta" },
+              { icon: "🩻", name: "CIMT Ultrasound", desc: "Radiation-free carotid ultrasound. Measures vascular age and stroke risk.", price: "From $150", href: "/screening#cimt" },
+              { icon: "🧬", name: "Whole Body MRI + Liquid Biopsy", desc: "Cancer detection across 50+ types — imaging and blood combined.", price: "From $2,500", href: "/screening#mri-biopsy" },
+            ].map((scan) => (
+              <Link
+                key={scan.name}
+                href={scan.href}
+                className="bg-[var(--color-surface)] border border-[var(--color-border)] rounded-2xl p-6 hover:border-[var(--color-teal)]/40 transition-colors group flex flex-col"
+              >
+                <span className="text-3xl mb-4 block">{scan.icon}</span>
+                <h3 className="text-base font-semibold text-white mb-2 group-hover:text-[var(--color-teal)] transition-colors">{scan.name}</h3>
+                <p className="text-xs text-[var(--color-muted)] leading-relaxed flex-1">{scan.desc}</p>
+                <p className="text-sm font-bold text-[var(--color-teal)] mt-4">{scan.price}</p>
+              </Link>
+            ))}
+          </div>
+          <div className="text-center">
+            <Link href="/screening" className="text-sm text-[var(--color-teal)] hover:underline">
+              Compare all four scans + find a location near you →
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="py-20 px-6 bg-[var(--color-surface)] border-y border-[var(--color-border)]">
         <div className="max-w-2xl mx-auto text-center">
